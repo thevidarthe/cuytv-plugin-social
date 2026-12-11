@@ -1,0 +1,26 @@
+{
+  "id": "cuy-social",
+  "name": "Cuy Social",
+  "description": "Comentario y reacción en el dispositivo. Permite compartir un título o comentario con otra aplicación.",
+  "version": "1.1.0",
+  "apiVersion": 35,
+  "entry": "plugin.js",
+  "capabilities": [
+    "comments",
+    "reactions",
+    "share"
+  ],
+  "categories": [
+    "social"
+  ],
+  "provides": {
+    "social.postComment": true,
+    "social.getFeed": true,
+    "social.likeContent": true,
+    "identity.getState": true
+  },
+  "signature": {
+    "algorithm": "SHA256withECDSA",
+    "authorKey": "571bdbbd69e197b40d8361fa86fe3018a02ad41f20bbe9a53f6ddefc7d29fe1f"
+  }
+}
